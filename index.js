@@ -1,27 +1,18 @@
-// console.log("Salom dunyo");
-// console.error("Xatolik yuz berdi");
-// console.table([
-//   {
-//     ism: "Ali",
-//     yosh: 20,
-//   },
-//   {
-//     ism: "Vali",
-//     yosh: 30,
-//   },
-// ]);
+const ism = "Aziz";
+let yosh = 20;
+const shahar = "Toshkent";
+let kasb = "Talaba";
+const sevimliRang = "ko'k";
 
-// if (true) {
-//   var a = 4;
-//   let b = 5;
-// }
+console.log(ism, yosh, shahar, kasb, sevimliRang);
 
-// console.log(a);
-// console.log(b);
+yosh = 21;
+kasb = "Dasturchi";
+console.log(yosh, kasb);
 
-// for (var i = 0; i < 3; i++) {}
-// console.log(i);
+console.table([
+  { ism: "Ali", familya: "Valiyev" },
+  { ism: "Ali", familya: "Valiyev" },
+]);
 
-// for (let j = 0; j < 3; j++) {}
-// console.log(j);
-
+console.error("salom");
